@@ -1,477 +1,531 @@
-- repo: chimera
-  subrepo: main
+- repo: alpine_3_18
+  subrepo: community
   srcname: nemu
-  binname: nemu-man
-  visiblename: nemu-man
+  binname: nemu
+  visiblename: nemu
+  version: 3.2.0
+  origversion: 3.2.0-r2
+  status: outdated
+  summary: Ncurses UI for QEMU
+  maintainers:
+    - txgk@bk.ru
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_18
+  subrepo: community
+  srcname: nemu
+  binname: nemu-bash-completion
+  visiblename: nemu-bash-completion
+  version: 3.2.0
+  origversion: 3.2.0-r2
+  status: outdated
+  summary: Bash completions for nemu
+  maintainers:
+    - txgk@bk.ru
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_18
+  subrepo: community
+  srcname: nemu
+  binname: nemu-doc
+  visiblename: nemu-doc
+  version: 3.2.0
+  origversion: 3.2.0-r2
+  status: outdated
+  summary: Ncurses UI for QEMU (documentation)
+  maintainers:
+    - txgk@bk.ru
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_18
+  subrepo: community
+  srcname: nemu
+  binname: nemu-lang
+  visiblename: nemu-lang
+  version: 3.2.0
+  origversion: 3.2.0-r2
+  status: outdated
+  summary: Languages for package nemu
+  maintainers:
+    - txgk@bk.ru
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_18
+  subrepo: community
+  srcname: nemu
+  binname: nemu-zsh-completion
+  visiblename: nemu-zsh-completion
+  version: 3.2.0
+  origversion: 3.2.0-r2
+  status: outdated
+  summary: Zsh completions for nemu
+  maintainers:
+    - txgk@bk.ru
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_19
+  subrepo: community
+  srcname: nemu
+  binname: nemu
+  visiblename: nemu
+  version: 3.3.0
+  origversion: 3.3.0-r0
+  status: outdated
+  summary: Ncurses UI for QEMU
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_19
+  subrepo: community
+  srcname: nemu
+  binname: nemu-bash-completion
+  visiblename: nemu-bash-completion
+  version: 3.3.0
+  origversion: 3.3.0-r0
+  status: outdated
+  summary: Bash completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_19
+  subrepo: community
+  srcname: nemu
+  binname: nemu-doc
+  visiblename: nemu-doc
+  version: 3.3.0
+  origversion: 3.3.0-r0
+  status: outdated
+  summary: Ncurses UI for QEMU (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_19
+  subrepo: community
+  srcname: nemu
+  binname: nemu-lang
+  visiblename: nemu-lang
+  version: 3.3.0
+  origversion: 3.3.0-r0
+  status: outdated
+  summary: Languages for package nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_19
+  subrepo: community
+  srcname: nemu
+  binname: nemu-zsh-completion
+  visiblename: nemu-zsh-completion
+  version: 3.3.0
+  origversion: 3.3.0-r0
+  status: outdated
+  summary: Zsh completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nemu
+  binname: nemu
+  visiblename: nemu
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Ncurses UI for QEMU
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nemu
+  binname: nemu-bash-completion
+  visiblename: nemu-bash-completion
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Bash completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nemu
+  binname: nemu-doc
+  visiblename: nemu-doc
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Ncurses UI for QEMU (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nemu
+  binname: nemu-lang
+  visiblename: nemu-lang
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Languages for package nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nemu
+  binname: nemu-zsh-completion
+  visiblename: nemu-zsh-completion
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Zsh completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nemu
+  binname: nemu
+  visiblename: nemu
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Ncurses UI for QEMU
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nemu
+  binname: nemu-bash-completion
+  visiblename: nemu-bash-completion
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Bash completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nemu
+  binname: nemu-doc
+  visiblename: nemu-doc
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Ncurses UI for QEMU (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nemu
+  binname: nemu-lang
+  visiblename: nemu-lang
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Languages for package nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nemu
+  binname: nemu-zsh-completion
+  visiblename: nemu-zsh-completion
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Zsh completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nemu
+  binname: nemu
+  visiblename: nemu
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Ncurses UI for QEMU
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nemu
+  binname: nemu-bash-completion
+  visiblename: nemu-bash-completion
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Bash completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nemu
+  binname: nemu-doc
+  visiblename: nemu-doc
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Ncurses UI for QEMU (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nemu
+  binname: nemu-lang
+  visiblename: nemu-lang
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Languages for package nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nemu
+  binname: nemu-zsh-completion
+  visiblename: nemu-zsh-completion
+  version: 3.3.1
+  origversion: 3.3.1-r0
+  status: outdated
+  summary: Zsh completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nemu
+  binname: nemu
+  visiblename: nemu
+  version: 3.3.1
+  origversion: 3.3.1-r1
+  status: outdated
+  summary: Ncurses UI for QEMU
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nemu
+  binname: nemu-bash-completion
+  visiblename: nemu-bash-completion
+  version: 3.3.1
+  origversion: 3.3.1-r1
+  status: outdated
+  summary: Bash completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nemu
+  binname: nemu-doc
+  visiblename: nemu-doc
+  version: 3.3.1
+  origversion: 3.3.1-r1
+  status: outdated
+  summary: Ncurses UI for QEMU (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nemu
+  binname: nemu-lang
+  visiblename: nemu-lang
+  version: 3.3.1
+  origversion: 3.3.1-r1
+  status: outdated
+  summary: Languages for package nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nemu
+  binname: nemu-zsh-completion
+  visiblename: nemu-zsh-completion
+  version: 3.3.1
+  origversion: 3.3.1-r1
+  status: outdated
+  summary: Zsh completions for nemu
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nemu
+  binname: nemu
+  visiblename: nemu
+  version: 3.4.0
+  origversion: 3.4.0-r0
+  status: outdated
+  summary: Ncurses UI for QEMU
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nemu
+  binname: nemu-bash-completion
+  visiblename: nemu-bash-completion
+  version: 3.4.0
+  origversion: 3.4.0-r0
+  status: outdated
+  summary: Bash completions for nemu
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nemu
+  binname: nemu-doc
+  visiblename: nemu-doc
+  version: 3.4.0
+  origversion: 3.4.0-r0
+  status: outdated
+  summary: Ncurses UI for QEMU (documentation)
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nemu
+  binname: nemu-lang
+  visiblename: nemu-lang
+  version: 3.4.0
+  origversion: 3.4.0-r0
+  status: outdated
+  summary: Languages for package nemu
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nemu
+  binname: nemu-zsh-completion
+  visiblename: nemu-zsh-completion
+  version: 3.4.0
+  origversion: 3.4.0-r0
+  status: outdated
+  summary: Zsh completions for nemu
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nemu
+  binname: nemu
+  visiblename: nemu
+  version: 3.5.0
+  origversion: 3.5.0-r0
+  status: newest
+  summary: Ncurses UI for QEMU
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nemu
+  binname: nemu-bash-completion
+  visiblename: nemu-bash-completion
+  version: 3.5.0
+  origversion: 3.5.0-r0
+  status: newest
+  summary: Bash completions for nemu
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nemu
+  binname: nemu-doc
+  visiblename: nemu-doc
+  version: 3.5.0
+  origversion: 3.5.0-r0
+  status: newest
+  summary: Ncurses UI for QEMU (documentation)
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nemu
+  binname: nemu-lang
+  visiblename: nemu-lang
+  version: 3.5.0
+  origversion: 3.5.0-r0
+  status: newest
+  summary: Languages for package nemu
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nemu
+  binname: nemu-zsh-completion
+  visiblename: nemu-zsh-completion
+  version: 3.5.0
+  origversion: 3.5.0-r0
+  status: newest
+  summary: Zsh completions for nemu
+  maintainers:
+    - jvogel@stygian.me
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: nemu
+  binname: nemu
+  visiblename: nemu
   version: 3.5.0
   origversion: 3.5.0-r1
   status: newest
-  summary: Ncurses UI for QEMU (manual pages)
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_18
-  subrepo: community
-  srcname: nemu
-  binname: nemu
-  visiblename: nemu
-  version: 3.2.0
-  origversion: 3.2.0-r2
-  status: outdated
-  summary: Ncurses UI for QEMU
-  maintainers:
-    - txgk@bk.ru
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_18
-  subrepo: community
-  srcname: nemu
-  binname: nemu-bash-completion
-  visiblename: nemu-bash-completion
-  version: 3.2.0
-  origversion: 3.2.0-r2
-  status: outdated
-  summary: Bash completions for nemu
-  maintainers:
-    - txgk@bk.ru
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_18
-  subrepo: community
-  srcname: nemu
-  binname: nemu-doc
-  visiblename: nemu-doc
-  version: 3.2.0
-  origversion: 3.2.0-r2
-  status: outdated
-  summary: Ncurses UI for QEMU (documentation)
-  maintainers:
-    - txgk@bk.ru
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_18
-  subrepo: community
-  srcname: nemu
-  binname: nemu-lang
-  visiblename: nemu-lang
-  version: 3.2.0
-  origversion: 3.2.0-r2
-  status: outdated
-  summary: Languages for package nemu
-  maintainers:
-    - txgk@bk.ru
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_18
-  subrepo: community
-  srcname: nemu
-  binname: nemu-zsh-completion
-  visiblename: nemu-zsh-completion
-  version: 3.2.0
-  origversion: 3.2.0-r2
-  status: outdated
-  summary: Zsh completions for nemu
-  maintainers:
-    - txgk@bk.ru
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: nemu
-  binname: nemu
-  visiblename: nemu
-  version: 3.3.0
-  origversion: 3.3.0-r0
-  status: outdated
-  summary: Ncurses UI for QEMU
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: nemu
-  binname: nemu-bash-completion
-  visiblename: nemu-bash-completion
-  version: 3.3.0
-  origversion: 3.3.0-r0
-  status: outdated
-  summary: Bash completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: nemu
-  binname: nemu-doc
-  visiblename: nemu-doc
-  version: 3.3.0
-  origversion: 3.3.0-r0
-  status: outdated
-  summary: Ncurses UI for QEMU (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: nemu
-  binname: nemu-lang
-  visiblename: nemu-lang
-  version: 3.3.0
-  origversion: 3.3.0-r0
-  status: outdated
-  summary: Languages for package nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: nemu
-  binname: nemu-zsh-completion
-  visiblename: nemu-zsh-completion
-  version: 3.3.0
-  origversion: 3.3.0-r0
-  status: outdated
-  summary: Zsh completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nemu
-  binname: nemu
-  visiblename: nemu
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Ncurses UI for QEMU
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nemu
-  binname: nemu-bash-completion
-  visiblename: nemu-bash-completion
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Bash completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nemu
-  binname: nemu-doc
-  visiblename: nemu-doc
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Ncurses UI for QEMU (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nemu
-  binname: nemu-lang
-  visiblename: nemu-lang
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Languages for package nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nemu
-  binname: nemu-zsh-completion
-  visiblename: nemu-zsh-completion
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Zsh completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nemu
-  binname: nemu
-  visiblename: nemu
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Ncurses UI for QEMU
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nemu
-  binname: nemu-bash-completion
-  visiblename: nemu-bash-completion
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Bash completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nemu
-  binname: nemu-doc
-  visiblename: nemu-doc
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Ncurses UI for QEMU (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nemu
-  binname: nemu-lang
-  visiblename: nemu-lang
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Languages for package nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nemu
-  binname: nemu-zsh-completion
-  visiblename: nemu-zsh-completion
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Zsh completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nemu
-  binname: nemu
-  visiblename: nemu
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Ncurses UI for QEMU
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nemu
-  binname: nemu-bash-completion
-  visiblename: nemu-bash-completion
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Bash completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nemu
-  binname: nemu-doc
-  visiblename: nemu-doc
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Ncurses UI for QEMU (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nemu
-  binname: nemu-lang
-  visiblename: nemu-lang
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Languages for package nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nemu
-  binname: nemu-zsh-completion
-  visiblename: nemu-zsh-completion
-  version: 3.3.1
-  origversion: 3.3.1-r0
-  status: outdated
-  summary: Zsh completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nemu
-  binname: nemu
-  visiblename: nemu
-  version: 3.3.1
-  origversion: 3.3.1-r1
-  status: outdated
-  summary: Ncurses UI for QEMU
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nemu
-  binname: nemu-bash-completion
-  visiblename: nemu-bash-completion
-  version: 3.3.1
-  origversion: 3.3.1-r1
-  status: outdated
-  summary: Bash completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nemu
-  binname: nemu-doc
-  visiblename: nemu-doc
-  version: 3.3.1
-  origversion: 3.3.1-r1
-  status: outdated
-  summary: Ncurses UI for QEMU (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nemu
-  binname: nemu-lang
-  visiblename: nemu-lang
-  version: 3.3.1
-  origversion: 3.3.1-r1
-  status: outdated
-  summary: Languages for package nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nemu
-  binname: nemu-zsh-completion
-  visiblename: nemu-zsh-completion
-  version: 3.3.1
-  origversion: 3.3.1-r1
-  status: outdated
-  summary: Zsh completions for nemu
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nemu
-  binname: nemu
-  visiblename: nemu
-  version: 3.4.0
-  origversion: 3.4.0-r0
-  status: outdated
-  summary: Ncurses UI for QEMU
-  maintainers:
-    - jvogel@stygian.me
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nemu
-  binname: nemu-bash-completion
-  visiblename: nemu-bash-completion
-  version: 3.4.0
-  origversion: 3.4.0-r0
-  status: outdated
-  summary: Bash completions for nemu
-  maintainers:
-    - jvogel@stygian.me
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nemu
-  binname: nemu-doc
-  visiblename: nemu-doc
-  version: 3.4.0
-  origversion: 3.4.0-r0
-  status: outdated
-  summary: Ncurses UI for QEMU (documentation)
-  maintainers:
-    - jvogel@stygian.me
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nemu
-  binname: nemu-lang
-  visiblename: nemu-lang
-  version: 3.4.0
-  origversion: 3.4.0-r0
-  status: outdated
-  summary: Languages for package nemu
-  maintainers:
-    - jvogel@stygian.me
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nemu
-  binname: nemu-zsh-completion
-  visiblename: nemu-zsh-completion
-  version: 3.4.0
-  origversion: 3.4.0-r0
-  status: outdated
-  summary: Zsh completions for nemu
-  maintainers:
-    - jvogel@stygian.me
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: nemu
-  binname: nemu
-  visiblename: nemu
-  version: 3.5.0
-  origversion: 3.5.0-r0
-  status: newest
   summary: Ncurses UI for QEMU
   maintainers:
     - jvogel@stygian.me
@@ -483,7 +537,7 @@
   binname: nemu-bash-completion
   visiblename: nemu-bash-completion
   version: 3.5.0
-  origversion: 3.5.0-r0
+  origversion: 3.5.0-r1
   status: newest
   summary: Bash completions for nemu
   maintainers:
@@ -496,7 +550,7 @@
   binname: nemu-doc
   visiblename: nemu-doc
   version: 3.5.0
-  origversion: 3.5.0-r0
+  origversion: 3.5.0-r1
   status: newest
   summary: Ncurses UI for QEMU (documentation)
   maintainers:
@@ -509,7 +563,7 @@
   binname: nemu-lang
   visiblename: nemu-lang
   version: 3.5.0
-  origversion: 3.5.0-r0
+  origversion: 3.5.0-r1
   status: newest
   summary: Languages for package nemu
   maintainers:
@@ -522,7 +576,7 @@
   binname: nemu-zsh-completion
   visiblename: nemu-zsh-completion
   version: 3.5.0
-  origversion: 3.5.0-r0
+  origversion: 3.5.0-r1
   status: newest
   summary: Zsh completions for nemu
   maintainers:
@@ -574,7 +628,7 @@
   binname: nemu
   visiblename: nemu
   version: 3.5.0
-  origversion: 3.5.0-r1
+  origversion: 3.5.0-r2
   status: newest
   summary: Ncurses UI for QEMU
   licenses:
@@ -585,7 +639,7 @@
   binname: nemu-bashcomp
   visiblename: nemu-bashcomp
   version: 3.5.0
-  origversion: 3.5.0-r1
+  origversion: 3.5.0-r2
   status: newest
   summary: Ncurses UI for QEMU (bash completions)
   licenses:
@@ -596,7 +650,7 @@
   binname: nemu-doc
   visiblename: nemu-doc
   version: 3.5.0
-  origversion: 3.5.0-r1
+  origversion: 3.5.0-r2
   status: newest
   summary: Ncurses UI for QEMU (documentation)
   licenses:
@@ -607,9 +661,20 @@
   binname: nemu-locale
   visiblename: nemu-locale
   version: 3.5.0
-  origversion: 3.5.0-r1
+  origversion: 3.5.0-r2
   status: newest
   summary: Ncurses UI for QEMU (locale data)
+  licenses:
+    - BSD-2-Clause
+- repo: chimera
+  subrepo: main
+  srcname: nemu
+  binname: nemu-man
+  visiblename: nemu-man
+  version: 3.5.0
+  origversion: 3.5.0-r2
+  status: newest
+  summary: Ncurses UI for QEMU (manual pages)
   licenses:
     - BSD-2-Clause
 - repo: chimera
@@ -618,7 +683,7 @@
   binname: nemu-zshcomp
   visiblename: nemu-zshcomp
   version: 3.5.0
-  origversion: 3.5.0-r1
+  origversion: 3.5.0-r2
   status: newest
   summary: Ncurses UI for QEMU (zsh completions)
   licenses:
